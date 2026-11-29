@@ -1,0 +1,45 @@
+{
+  "editions": {
+    "description": "原作授权按 family 共用实体版额，eligible 为可用材料，limit 是最大正式件数",
+    "fields": {
+      "id": null,
+      "family": null,
+      "format": null,
+      "limit": null,
+      "eligible": null,
+      "channel": null
+    }
+  },
+  "impressions": {
+    "description": "加工报单，serial 为可印在实物的编号，mark 是真实物理标记",
+    "fields": {
+      "id": null,
+      "edition": "editions",
+      "serial": null,
+      "mark": null,
+      "material": null,
+      "kind": null
+    }
+  },
+  "sales": {
+    "description": "卖出与修理送回的原始凭据",
+    "fields": {
+      "id": null,
+      "print": "impressions",
+      "channel": null,
+      "buyer": null,
+      "at": null,
+      "kind": null
+    }
+  },
+  "disposals": {
+    "description": "负责方对所持旧物作废的证明与收件观察独立",
+    "fields": {
+      "id": null,
+      "print": "impressions",
+      "facility": null,
+      "event": null,
+      "at": null
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "edition-s",
+    "family": "rice-home",
+    "format": "small",
+    "limit": 3,
+    "eligible": [
+      "ink-paper"
+    ],
+    "channel": "fair-a"
+  },
+  {
+    "id": "edition-l",
+    "family": "rice-home",
+    "format": "large",
+    "limit": 3,
+    "eligible": [
+      "ink-paper"
+    ],
+    "channel": "shop-b"
+  },
+  {
+    "id": "sample-x",
+    "family": "rice-street",
+    "format": "proof",
+    "limit": 0,
+    "eligible": [
+      "linen"
+    ],
+    "channel": "show-only"
+  }
+]

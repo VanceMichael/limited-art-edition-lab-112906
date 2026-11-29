@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ret-1",
+    "print": "print-1",
+    "facility": "workshop-c",
+    "event": "intake",
+    "at": "12:17"
+  },
+  {
+    "id": "ret-2",
+    "print": "print-1",
+    "facility": "workshop-c",
+    "event": "void-confirmed",
+    "at": "13:27"
+  },
+  {
+    "id": "ret-3",
+    "print": "print-2",
+    "facility": "workshop-c",
+    "event": "intake",
+    "at": "12:18"
+  }
+]

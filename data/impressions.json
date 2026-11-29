@@ -1,0 +1,34 @@
+[
+  {
+    "id": "print-1",
+    "edition": "edition-s",
+    "serial": "01",
+    "mark": "mark-a93",
+    "material": "ink-paper",
+    "kind": "retail"
+  },
+  {
+    "id": "print-2",
+    "edition": "edition-l",
+    "serial": "02",
+    "mark": "mark-b84",
+    "material": "ink-paper",
+    "kind": "retail"
+  },
+  {
+    "id": "print-3",
+    "edition": "edition-l",
+    "serial": "01",
+    "mark": "mark-a95",
+    "material": "ink-paper",
+    "kind": "replacement"
+  },
+  {
+    "id": "print-x",
+    "edition": "sample-x",
+    "serial": "07",
+    "mark": "mark-x31",
+    "material": "linen",
+    "kind": "proof"
+  }
+]

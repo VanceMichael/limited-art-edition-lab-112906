@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sale-1",
+    "print": "print-1",
+    "channel": "fair-a",
+    "buyer": "visitor-q",
+    "at": "10:30",
+    "kind": "sold"
+  },
+  {
+    "id": "sale-2",
+    "print": "print-2",
+    "channel": "shop-b",
+    "buyer": "visitor-z",
+    "at": "10:54",
+    "kind": "sold"
+  },
+  {
+    "id": "return-1",
+    "print": "print-1",
+    "channel": "fair-a",
+    "buyer": "visitor-q",
+    "at": "12:12",
+    "kind": "repair-received"
+  }
+]
