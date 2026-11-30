@@ -8,6 +8,7 @@
   },
   "scripts": {
     "start": "node tools/records.mjs",
+    "start:business": "node tools/business-server.mjs",
     "test": "node --test"
   }
 }
